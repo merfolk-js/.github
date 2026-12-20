@@ -26,5 +26,5 @@ each repository's `CONTRIBUTING.md` explains how to set it up and test a change.
 ## Maintainer
 
 merfolk-js is created and maintained by [Jason Worden](https://github.com/jasonworden)
-([jasonworden.com](https://jasonworden.com)). If these tools save you time, you can
-[support the work on Ko-fi](https://ko-fi.com/jasonworden).
+([jasonworden.com](https://jasonworden.com)). If these tools save you time, you can sponsor
+the work on [GitHub Sponsors](https://github.com/sponsors/jasonworden) or [Ko-fi](https://ko-fi.com/jasonworden).
