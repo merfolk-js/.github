@@ -4,7 +4,7 @@
 </p>
 
 Tools for [Mermaid](https://mermaid.js.org) diagrams on the web: themed, captioned and enlargeable.
-See them all at [merfolkjs.com](https://merfolkjs.com).
+See them all at [merfolk.jasonworden.com](https://merfolk.jasonworden.com).
 
 | Project | What it does |
 | --- | --- |
