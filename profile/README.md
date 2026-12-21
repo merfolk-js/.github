@@ -1,8 +1,6 @@
 <p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/merfolk-js/brand/raw/main/logo/lockup-horizontal-on-dark.svg">
-    <img src="https://github.com/merfolk-js/brand/raw/main/logo/lockup-horizontal-on-light.svg" alt="merfolk-js" height="72">
-  </picture>
+  <img src="https://github.com/merfolk-js/brand/raw/main/logo/lockup-horizontal-on-light.svg#gh-light-mode-only" alt="merfolk-js" height="72">
+  <img src="https://github.com/merfolk-js/brand/raw/main/logo/lockup-horizontal-on-dark.svg#gh-dark-mode-only" alt="merfolk-js" height="72">
 </p>
 
 Tools for [Mermaid](https://mermaid.js.org) diagrams on the web: themed, captioned and enlargeable.
